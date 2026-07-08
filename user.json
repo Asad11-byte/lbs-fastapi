@@ -1,17 +1,10 @@
 [
     {
         "name": "Ahmad",
-        "book status": "available",
         "book name": "Python for Beginners",
         "book author": "John Doe",
-        "book price": 29.99
-    },
-    {
-        "name": "Asad",
-        "book status": "checked out",
-        "book name": "Advanced Python Programming",
-        "book author": "Jane Smith",
-        "book price": 39.99
+        "book price": 10000.0,
+        "book status": "available"
     },
     {
         "name": "Ali",
